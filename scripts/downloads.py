@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Count MacForge installs from GitHub release downloads.
+"""Count MacShed installs from GitHub release downloads.
 
 GitHub keeps a download count on every release asset, so there is nothing to
 embed in the apps or the website: no cookies, no tracker, no telemetry.
@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "installs"
 
-# Same apps as the website: the eight in the grid plus the "Also in the forge" tools.
+# Same apps as the website: the eight in the grid plus the "Also in the shed" tools.
 APPS = [
     ("top-frame/top-frame", "Top Frame"),
     ("Sollama123/autoframe", "AutoFrame"),
@@ -45,7 +45,7 @@ NOT_AN_INSTALL = re.compile(r"(sha\d*|checksum|sums|symbols?|dsym|source|licen[c
 
 
 def api_get(url: str):
-    headers = {"Accept": "application/vnd.github+json", "User-Agent": "macforge-download-stats"}
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "macshed-download-stats"}
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = f"Bearer {token}"
@@ -116,7 +116,7 @@ def main() -> int:
     hist_path.write_text(json.dumps(hist, indent=2, ensure_ascii=False) + "\n")
 
     lines = [
-        f"### MacForge installs — {day} (GitHub release downloads)",
+        f"### MacShed installs — {day} (GitHub release downloads)",
         "",
         "| App | Downloads | vs. previous day | Releases | Latest |",
         "|---|---:|---:|---:|---|",
