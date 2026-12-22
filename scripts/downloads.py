@@ -26,17 +26,17 @@ OUT = ROOT / "installs"
 # Same apps as the website: the eight in the grid plus the "Also in the forge" tools.
 APPS = [
     ("top-frame/top-frame", "Top Frame"),
-    ("Sollama123/autoframe", "AutoFrame"),
-    ("Sollama123/passdrill", "Passdrill"),
-    ("Sollama123/ClearMic", "ClearMic"),
-    ("Sollama123/FocusLockAI", "Focus Lock AI"),
-    ("Sollama123/Keyflux", "Keyflux"),
-    ("Sollama123/zelquen", "Zelquen"),
-    ("Sollama123/banish", "Banish"),
+    ("macforgehq/autoframe", "AutoFrame"),
+    ("macforgehq/passdrill", "Passdrill"),
+    ("macforgehq/ClearMic", "ClearMic"),
+    ("macforgehq/FocusLockAI", "Focus Lock AI"),
+    ("macforgehq/Keyflux", "Keyflux"),
+    ("macforgehq/zelquen", "Zelquen"),
+    ("macforgehq/banish", "Banish"),
     ("top-frame/topframe-detect", "topframe-detect"),
-    ("Sollama123/leakcheck", "leakcheck"),
-    ("Sollama123/devreport", "devreport"),
-    ("Sollama123/ai-humanizer", "ai-humanizer"),
+    ("macforgehq/leakcheck", "leakcheck"),
+    ("macforgehq/devreport", "devreport"),
+    ("macforgehq/ai-humanizer", "ai-humanizer"),
 ]
 
 # Installable files only. Checksums, symbols, docs and videos are not installs.

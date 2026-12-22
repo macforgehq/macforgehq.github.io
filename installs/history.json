@@ -1,16 +1,16 @@
 {
   "2026-12-22": {
-    "top-frame/top-frame": 792,
-    "Sollama123/autoframe": 0,
-    "Sollama123/passdrill": 3,
-    "Sollama123/ClearMic": 0,
-    "Sollama123/FocusLockAI": 1,
-    "Sollama123/Keyflux": 0,
-    "Sollama123/zelquen": 0,
-    "Sollama123/banish": 0,
+    "top-frame/top-frame": 814,
+    "macforgehq/autoframe": 0,
+    "macforgehq/passdrill": 4,
+    "macforgehq/ClearMic": 0,
+    "macforgehq/FocusLockAI": 1,
+    "macforgehq/Keyflux": 0,
+    "macforgehq/zelquen": 0,
+    "macforgehq/banish": 1,
     "top-frame/topframe-detect": 18,
-    "Sollama123/leakcheck": 0,
-    "Sollama123/devreport": 0,
-    "Sollama123/ai-humanizer": 10
+    "macforgehq/leakcheck": 67,
+    "macforgehq/devreport": 0,
+    "macforgehq/ai-humanizer": 10
   }
 }

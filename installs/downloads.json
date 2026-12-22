@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-22T14:50:42Z",
+  "updated": "2026-12-22T22:17:26Z",
   "note": "GitHub release-asset downloads (installable files only). A download is not a unique person.",
   "apps": [
     {
       "repo": "top-frame/top-frame",
       "name": "Top Frame",
-      "downloads": 792,
-      "releases": 76,
-      "latest": "v5.0.0-beta.9",
-      "latest_at": "2026-12-21T18:49:56Z"
+      "downloads": 814,
+      "releases": 78,
+      "latest": "v5.0.0-beta.13",
+      "latest_at": "2026-12-22T20:24:21Z"
     },
     {
-      "repo": "Sollama123/autoframe",
+      "repo": "macforgehq/autoframe",
       "name": "AutoFrame",
       "downloads": 0,
-      "releases": 0,
-      "latest": null,
-      "latest_at": null
+      "releases": 2,
+      "latest": "v1.0.1",
+      "latest_at": "2026-12-22T16:31:47Z"
     },
     {
-      "repo": "Sollama123/passdrill",
+      "repo": "macforgehq/passdrill",
       "name": "Passdrill",
-      "downloads": 3,
-      "releases": 1,
-      "latest": "v1.1.2",
-      "latest_at": "2026-12-20T02:49:54Z"
+      "downloads": 4,
+      "releases": 2,
+      "latest": "v2.0.0-beta.1",
+      "latest_at": "2026-12-22T15:17:31Z"
     },
     {
-      "repo": "Sollama123/ClearMic",
+      "repo": "macforgehq/ClearMic",
       "name": "ClearMic",
       "downloads": 0,
-      "releases": 0,
-      "latest": null,
-      "latest_at": null
+      "releases": 1,
+      "latest": "v0.4.0-beta.1",
+      "latest_at": "2026-12-22T19:21:38Z"
     },
     {
-      "repo": "Sollama123/FocusLockAI",
+      "repo": "macforgehq/FocusLockAI",
       "name": "Focus Lock AI",
       "downloads": 1,
       "releases": 1,
@@ -43,7 +43,7 @@
       "latest_at": "2026-12-22T08:01:24Z"
     },
     {
-      "repo": "Sollama123/Keyflux",
+      "repo": "macforgehq/Keyflux",
       "name": "Keyflux",
       "downloads": 0,
       "releases": 0,
@@ -51,7 +51,7 @@
       "latest_at": null
     },
     {
-      "repo": "Sollama123/zelquen",
+      "repo": "macforgehq/zelquen",
       "name": "Zelquen",
       "downloads": 0,
       "releases": 1,
@@ -59,12 +59,12 @@
       "latest_at": "2026-12-22T08:02:54Z"
     },
     {
-      "repo": "Sollama123/banish",
+      "repo": "macforgehq/banish",
       "name": "Banish",
-      "downloads": 0,
-      "releases": 0,
-      "latest": null,
-      "latest_at": null
+      "downloads": 1,
+      "releases": 1,
+      "latest": "v0.2.0-beta.1",
+      "latest_at": "2026-12-22T19:20:25Z"
     },
     {
       "repo": "top-frame/topframe-detect",
@@ -75,15 +75,15 @@
       "latest_at": "2026-12-15T02:00:48Z"
     },
     {
-      "repo": "Sollama123/leakcheck",
+      "repo": "macforgehq/leakcheck",
       "name": "leakcheck",
-      "downloads": 0,
-      "releases": 0,
-      "latest": null,
-      "latest_at": null
+      "downloads": 67,
+      "releases": 5,
+      "latest": "v0.2.3",
+      "latest_at": "2026-12-22T21:05:12Z"
     },
     {
-      "repo": "Sollama123/devreport",
+      "repo": "macforgehq/devreport",
       "name": "devreport",
       "downloads": 0,
       "releases": 0,
@@ -91,7 +91,7 @@
       "latest_at": null
     },
     {
-      "repo": "Sollama123/ai-humanizer",
+      "repo": "macforgehq/ai-humanizer",
       "name": "ai-humanizer",
       "downloads": 10,
       "releases": 1,
@@ -99,5 +99,5 @@
       "latest_at": "2026-12-13T17:48:34Z"
     }
   ],
-  "total": 824
+  "total": 915
 }
