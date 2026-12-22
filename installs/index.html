@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Installs — MacForge</title>
+  <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .installs-page { padding-bottom: 4rem; }
+    .installs-page .crumb { margin: 2rem 0 1.8rem; font-size: 0.85rem; color: var(--muted); }
+    .installs-page .crumb a:hover { color: var(--text); }
+    .installs-page h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); letter-spacing: -0.035em; line-height: 1.05; }
+    .installs-page .sub { color: var(--muted); max-width: 46rem; margin-top: 0.9rem; }
+    .installs-page .total { margin: 2.2rem 0 0.4rem; }
+    .installs-page .total strong { display: block; font-size: clamp(2.4rem, 7vw, 3.4rem); letter-spacing: -0.035em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .installs-page .total span { color: var(--muted); font-size: 0.9rem; }
+    .installs-page .updated { color: var(--faint); font-size: 0.8rem; margin-bottom: 1.6rem; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; background: var(--card); }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { padding: 0.72rem 1rem; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    tr:last-child td { border-bottom: 0; }
+    th { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--faint); }
+    td.num, th.num { text-align: right; }
+    td a { color: var(--text); }
+    td a:hover { color: var(--accent); }
+    .up { color: var(--green); }
+    .mono { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); }
+    .installs-page .fine { color: var(--faint); font-size: 0.82rem; margin-top: 1.2rem; max-width: 46rem; }
+    .installs-page .fine a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+    .installs-page .fine a:hover { color: var(--text); }
+    @media (max-width: 640px) { .opt { display: none; } }
+  </style>
+</head>
+<body class="installs-page">
+  <main class="container">
+    <p class="crumb"><a href="../">MacForge</a> / Installs</p>
+
+    <h1>Installs</h1>
+    <p class="sub">How many times the Mac apps have been downloaded from GitHub Releases. No tracker is embedded in the apps or on this site — GitHub publishes these counts for every release file.</p>
+
+    <p class="total"><strong id="total">—</strong><span>downloads across the forge</span></p>
+    <p class="updated" id="updated" aria-live="polite">Loading…</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">App</th>
+            <th scope="col" class="num">Downloads</th>
+            <th scope="col" class="num opt">Since last count</th>
+            <th scope="col" class="num opt">Releases</th>
+            <th scope="col" class="opt">Latest</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+
+    <p class="fine">
+      Counts installable files only (.dmg, .zip, .exe, .msi, .deb, .AppImage) and skips checksums, symbols and docs.
+      A download is not a unique person or a successful install — GitHub doesn't publish that. Updated daily by a
+      GitHub Action from <a href="https://github.com/macforgehq/macforgehq.github.io/blob/main/scripts/downloads.py">scripts/downloads.py</a> ·
+      <a href="downloads.json">downloads.json</a> · <a href="history.json">history.json</a>
+    </p>
+  </main>
+
+  <script>
+    (async () => {
+      const fmt = (n) => Number(n).toLocaleString("en-US");
+      const $ = (sel) => document.querySelector(sel);
+      const rows = $("#rows");
+      try {
+        const [data, hist] = await Promise.all([
+          fetch("./downloads.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("downloads.json " + r.status); return r.json(); }),
+          fetch("./history.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+        ]);
+        const day = data.updated.slice(0, 10);
+        const earlier = Object.keys(hist).filter((d) => d < day).sort();
+        const prev = earlier.length ? hist[earlier[earlier.length - 1]] : null;
+
+        for (const app of data.apps) {
+          const tr = document.createElement("tr");
+
+          const name = document.createElement("td");
+          const link = document.createElement("a");
+          link.href = "https://github.com/" + app.repo;
+          link.target = "_blank";
+          link.rel = "noopener";
+          link.textContent = app.name;
+          name.appendChild(link);
+
+          const dl = document.createElement("td");
+          dl.className = "num";
+          dl.textContent = fmt(app.downloads);
+
+          const change = document.createElement("td");
+          change.className = "num opt";
+          if (prev && typeof prev[app.repo] === "number") {
+            const d = app.downloads - prev[app.repo];
+            change.textContent = d > 0 ? "+" + fmt(d) : d < 0 ? fmt(d) : "0";
+            if (d > 0) change.classList.add("up");
+          } else {
+            change.textContent = "—";
+          }
+
+          const rel = document.createElement("td");
+          rel.className = "num opt";
+          rel.textContent = app.releases ? fmt(app.releases) : "—";
+
+          const latest = document.createElement("td");
+          latest.className = "opt mono";
+          latest.textContent = app.latest || "—";
+
+          tr.append(name, dl, change, rel, latest);
+          rows.appendChild(tr);
+        }
+
+        $("#total").textContent = fmt(data.total);
+        $("#updated").textContent = "Updated " + new Date(data.updated).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) + " (UTC)";
+      } catch (err) {
+        $("#updated").textContent = "Couldn't load the counts (" + err.message + ").";
+      }
+    })();
+  </script>
+</body>
+</html>
