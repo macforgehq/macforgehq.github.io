@@ -378,6 +378,57 @@ ul { padding: 0; list-style: none; }
 .app-links a { color: var(--accent); transition: opacity 0.2s ease; }
 .app-links a:hover { opacity: 0.75; text-decoration: underline; text-underline-offset: 3px; }
 
+/* Closed app (Zelquen): crossed out, still readable */
+.app-card.is-closed { border-style: dashed; }
+.app-card.is-closed:hover { transform: none; background: var(--card); border-color: var(--border); box-shadow: none; }
+.closed-flag {
+  align-self: flex-start;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 0.26rem 0.62rem;
+  margin-bottom: -0.3rem;
+}
+.app-icon-wrap { position: relative; display: inline-flex; flex: none; }
+.app-card.is-closed .app-icon { filter: grayscale(1); opacity: 0.5; box-shadow: none; }
+.app-card.is-closed .app-icon-wrap::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  top: 50%;
+  height: 2px;
+  background: var(--text);
+  opacity: 0.8;
+  border-radius: 2px;
+  transform: rotate(-28deg);
+}
+.app-card.is-closed h3 { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 2px; }
+.app-card.is-closed .app-tag,
+.app-card.is-closed .app-desc { color: var(--faint); }
+.app-card.is-closed .chips li { background: transparent; color: var(--muted); }
+.app-card.is-closed .app-links a { color: var(--muted); }
+.app-card.is-closed .app-links a:hover { color: var(--text); }
+.dock a.is-closed { position: relative; }
+.dock a.is-closed img { filter: grayscale(1); opacity: 0.5; }
+.dock a.is-closed::after {
+  content: "";
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 50%;
+  height: 2px;
+  background: var(--text);
+  opacity: 0.8;
+  border-radius: 2px;
+  transform: rotate(-28deg);
+  pointer-events: none;
+}
+
 /* ───────────── Top Frame spotlight ───────────── */
 .spotlight { position: relative; }
 .spotlight::before {
