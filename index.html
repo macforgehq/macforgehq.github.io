@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MacForge — Open-source Mac apps</title>
-  <meta name="description" content="MacForge builds open-source, local-first Mac apps: Top Frame, Banish, AutoFrame, Passdrill, ClearMic, FocusLock AI and Keyflux — plus leakcheck, a CLI that finds leaked API keys before you push. Native Swift and Rust. No accounts, no telemetry, no subscriptions. Zelquen is closed for now.">
+  <meta name="description" content="MacForge builds open-source, local-first Mac apps: Top Frame, Banish, AutoFrame, Passdrill, ClearMic, FocusLock AI, Keyflux and leakcheck, a CLI that finds leaked API keys before you push. Native Swift, Rust and Go. No accounts, no telemetry, no subscriptions. Zelquen is closed for now.">
   <meta property="og:title" content="MacForge — Open-source Mac apps">
   <meta property="og:description" content="Native Swift and Rust. Local-first. No accounts, no telemetry, no subscriptions.">
   <meta property="og:type" content="website">
@@ -67,11 +67,12 @@
           <a href="#app-clearmic" aria-label="ClearMic" title="ClearMic"><img src="assets/icons/clearmic.png" alt="" width="56" height="56"></a>
           <a href="#app-focuslock" aria-label="FocusLock AI" title="FocusLock AI"><img src="assets/icons/focuslock.png" alt="" width="56" height="56"></a>
           <a href="#app-keyflux" aria-label="Keyflux" title="Keyflux"><img src="assets/icons/keyflux.png" alt="" width="56" height="56"></a>
+          <a href="#app-leakcheck" aria-label="leakcheck" title="leakcheck"><img src="assets/icons/leakcheck.svg" alt="" width="56" height="56"></a>
           <a class="is-closed" href="#app-zelquen" aria-label="Zelquen — closed for now" title="Zelquen — closed for now"><img src="assets/icons/zelquen.png" alt="" width="56" height="56"></a>
         </div>
 
         <dl class="stats reveal">
-          <div><dt>Apps</dt><dd>7</dd></div>
+          <div><dt>Apps</dt><dd>8</dd></div>
           <div><dt>Trackers</dt><dd>0</dd></div>
           <div><dt>License</dt><dd>MIT · GPL-3.0</dd></div>
           <div><dt>Built for</dt><dd>macOS 12+</dd></div>
@@ -84,7 +85,7 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">The apps</p>
-          <h2>Seven apps. One philosophy.</h2>
+          <h2>Eight apps. One philosophy.</h2>
           <p class="section-sub">Every app in the forge is native, local-first and free to read. Pick one and put it to work. Zelquen is closed for now and parked at the end.</p>
         </div>
 
@@ -198,6 +199,22 @@
               <a href="https://github.com/Sollama123/Keyflux" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
               <a href="https://sollama123.github.io/Keyflux/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
               <a href="https://sollama123.github.io/Keyflux/app.html" target="_blank" rel="noopener">Launch <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" id="app-leakcheck">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/leakcheck.svg" alt="" width="64" height="64">
+              <div>
+                <h3>leakcheck</h3>
+                <p class="app-tag">Find the keys before you push.</p>
+              </div>
+            </div>
+            <p class="app-desc">Scans your working tree, staged changes and git history for leaked API keys — masked, with a revoke link for each one, and a one-command pre-commit hook.</p>
+            <ul class="chips"><li>Go 1.22+</li><li>MIT</li><li>CLI</li><li>Zero dependencies</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/Sollama123/leakcheck" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="#leakcheck">Sample output ↓</a>
             </div>
           </article>
 
@@ -414,12 +431,6 @@ brew install --cask top-frame/top-frame/top-frame</code></pre>
             <div>
               <h3><a href="https://github.com/top-frame/topframe-detect" target="_blank" rel="noopener">topframe-detect <span aria-hidden="true">↗</span></a></h3>
               <p>Private, on-device AI text and image detection for macOS. <span class="meta">v0.3.1</span></p>
-            </div>
-          </li>
-          <li class="reveal">
-            <div>
-              <h3><a href="https://github.com/Sollama123/leakcheck" target="_blank" rel="noopener">leakcheck <span aria-hidden="true">↗</span></a></h3>
-              <p>Find leaked API keys in your files, staged changes and git history before you push. <a class="more-inline" href="#leakcheck">See the sample output ↓</a></p>
             </div>
           </li>
           <li class="reveal">
