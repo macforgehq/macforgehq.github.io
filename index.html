@@ -37,6 +37,7 @@
         <a href="#closer">In pictures</a>
         <a href="#principles">Principles</a>
         <a href="#more">More</a>
+        <a href="#leakcheck">leakcheck</a>
         <a href="#skills">Skills</a>
       </nav>
       <a class="btn btn-small btn-ghost" href="https://github.com/macforgehq" target="_blank" rel="noopener">
@@ -417,12 +418,6 @@ brew install --cask top-frame/top-frame/top-frame</code></pre>
           </li>
           <li class="reveal">
             <div>
-              <h3><a href="https://github.com/Sollama123/leakcheck" target="_blank" rel="noopener">leakcheck <span aria-hidden="true">↗</span></a></h3>
-              <p>Find leaked API keys in your files, staged changes and git history before you push.</p>
-            </div>
-          </li>
-          <li class="reveal">
-            <div>
               <h3><a href="https://github.com/Sollama123/devreport" target="_blank" rel="noopener">devreport <span aria-hidden="true">↗</span></a></h3>
               <p>What did I do today? A local daily report over your sessions and GitHub activity.</p>
             </div>
@@ -434,6 +429,71 @@ brew install --cask top-frame/top-frame/top-frame</code></pre>
             </div>
           </li>
         </ul>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── leakcheck ───────────────────────── -->
+    <section class="section" id="leakcheck">
+      <div class="container">
+        <div class="tool-card reveal">
+          <div class="tool-copy">
+            <p class="eyebrow">Before you push</p>
+            <h2>leakcheck</h2>
+            <p class="tool-sub">Find the API key you left in a file — before you push it. leakcheck scans your working tree, your staged changes and your git history, shows a masked snippet and tells you exactly where to revoke it.</p>
+            <ul class="spot-list">
+              <li>21 key patterns: OpenAI, Anthropic, OpenRouter, GitHub, AWS, Google, Stripe, Slack, Twilio, Supabase, npm and more</li>
+              <li>Catches a key you deleted in a later commit — the history scan still finds the commit that added it</li>
+              <li>Masked in every report (first 8, last 4), and it never touches the network: no telemetry, no dependencies</li>
+              <li>Exit code 0 clean, 1 findings, 2 error. <code>--install-hook</code> drops it into your pre-commit hook; <code>--staged</code> checks only what you're about to commit</li>
+            </ul>
+            <div class="spot-meta">
+              <span class="pill">Go 1.22+</span>
+              <span class="pill">MIT</span>
+              <span class="pill">Zero dependencies</span>
+              <span class="pill">v0.1.0</span>
+            </div>
+            <div class="install">
+              <div class="install-head">
+                <span class="install-title">Install with Go</span>
+                <button class="copy-btn" type="button" data-copy="#leakcheck-install"><span class="copy-label">Copy</span></button>
+              </div>
+              <pre><code id="leakcheck-install">go install github.com/Sollama123/leakcheck@latest</code></pre>
+              <p class="install-note">Then run <code>leakcheck</code> in any project. Git is used for the history and staged scans.</p>
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://github.com/Sollama123/leakcheck" target="_blank" rel="noopener">Source on GitHub <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="https://github.com/Sollama123/leakcheck#readme" target="_blank" rel="noopener">Read the README <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <figure class="tool-shot">
+            <div class="tool-term">
+              <div class="term-bar" aria-hidden="true">
+                <span class="term-dots"><i></i><i></i><i></i></span>
+                <span class="term-title">leakcheck</span>
+              </div>
+              <pre><code><span class="t-prompt">$</span> <span class="t-strong">leakcheck</span>
+<span class="t-strong">leakcheck</span> <span class="t-dim">· ~/demo-app</span>
+<span class="t-dim">1 file scanned · 2 commits scanned · working tree + git history</span>
+
+<span class="t-head">WORKING TREE (1 finding)</span>
+  <span class="t-strong">config.js</span>
+    <span class="t-dim">line 1 ·</span> <span class="t-crit">[critical]</span> OpenRouter API key
+        <span class="t-label">key      </span><span class="t-secret">sk-or-v1…b1a0</span>
+        <span class="t-label">context  </span>export const apiKey = "sk-or-v1…b1a0";
+        <span class="t-label">Revoke:  </span><span class="t-link">https://openrouter.ai/settings/keys</span>
+
+<span class="t-head">GIT HISTORY (1 finding)</span>
+  <span class="t-dim">commit</span> <span class="t-strong">db15cf2</span> <span class="t-dim">· 2026-12-18</span>
+    <span class="t-strong">old.js:1</span> <span class="t-dim">·</span> <span class="t-crit">[critical]</span> Anthropic API key
+        <span class="t-label">key      </span><span class="t-secret">sk-ant-a…s9T0</span>
+        <span class="t-label">context  </span>const k = "sk-ant-a…s9T0";
+        <span class="t-label">Revoke:  </span><span class="t-link">https://console.anthropic.com/settings/keys</span>
+
+<span class="t-verdict">2 keys in 2 files. If any of these was ever pushed or shared, treat it as leaked: revoke it, then rotate.</span></code></pre>
+            </div>
+            <figcaption>Real output from a throwaway demo repo: one key still in the working tree, one that only survives in git history.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
