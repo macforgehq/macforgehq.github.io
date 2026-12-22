@@ -1,4 +1,4 @@
-// MacShed site — progressive enhancement only: reveal on scroll, copy buttons, nav shadow.
+// MacForge site — progressive enhancement only: reveal on scroll, copy buttons, nav shadow.
 document.documentElement.classList.add("js");
 const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

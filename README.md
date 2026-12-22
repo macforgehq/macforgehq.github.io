@@ -1,6 +1,6 @@
 # macforgehq.github.io
 
-Source of the MacShed website — **https://macforgehq.github.io**
+Source of the MacForge website — **https://macforgehq.github.io**
 
 Plain HTML, CSS and a little JavaScript. No framework, no build step, no analytics, no cookies.
 
