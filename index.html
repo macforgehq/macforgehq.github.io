@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MacForge — Open-source Mac apps</title>
+  <meta name="description" content="MacForge builds open-source, local-first Mac apps: Top Frame, Banish, AutoFrame, Passdrill, ClearMic, FocusLock AI, Keyflux and Zelquen. Native Swift and Rust. No accounts, no telemetry, no subscriptions.">
+  <meta property="og:title" content="MacForge — Open-source Mac apps">
+  <meta property="og:description" content="Native Swift and Rust. Local-first. No accounts, no telemetry, no subscriptions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://macforgehq.github.io/">
+  <meta property="og:image" content="https://macforgehq.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MacForge — Mac apps, forged in the open.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://macforgehq.github.io/">
+  <meta name="theme-color" content="#0a0a0c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo-180.png">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="MacForge — home">
+        <img src="assets/logo.svg" alt="" width="28" height="28">
+        <span>MacForge</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#apps">Apps</a>
+        <a href="#topframe">Top Frame</a>
+        <a href="#closer">In pictures</a>
+        <a href="#principles">Principles</a>
+        <a href="#more">More</a>
+        <a href="#skills">Skills</a>
+      </nav>
+      <a class="btn btn-small btn-ghost" href="https://github.com/macforgehq" target="_blank" rel="noopener">
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ───────────────────────── Hero ───────────────────────── -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">Open-source Mac apps</p>
+        <h1 class="reveal">Mac apps,<br><span class="grad">forged in the open.</span></h1>
+        <p class="lede reveal">Native Swift and Rust. Local-first. No accounts, no telemetry, no subscriptions — just small Mac apps that do one job properly.</p>
+        <div class="cta-row reveal">
+          <a class="btn btn-primary" href="#apps">Explore the apps</a>
+          <a class="btn btn-ghost" href="https://github.com/macforgehq" target="_blank" rel="noopener">MacForge on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="dock reveal" aria-label="Apps in the forge">
+          <a href="#app-top-frame" aria-label="Top Frame" title="Top Frame"><img src="assets/icons/top-frame.png" alt="" width="56" height="56"></a>
+          <a href="#app-banish" aria-label="Banish" title="Banish"><img src="assets/icons/banish.png" alt="" width="56" height="56"></a>
+          <a href="#app-autoframe" aria-label="AutoFrame" title="AutoFrame"><img src="assets/icons/autoframe.svg" alt="" width="56" height="56"></a>
+          <a href="#app-passdrill" aria-label="Passdrill" title="Passdrill"><img src="assets/icons/passdrill.svg" alt="" width="56" height="56"></a>
+          <a href="#app-clearmic" aria-label="ClearMic" title="ClearMic"><img src="assets/icons/clearmic.png" alt="" width="56" height="56"></a>
+          <a href="#app-focuslock" aria-label="FocusLock AI" title="FocusLock AI"><img src="assets/icons/focuslock.png" alt="" width="56" height="56"></a>
+          <a href="#app-keyflux" aria-label="Keyflux" title="Keyflux"><img src="assets/icons/keyflux.png" alt="" width="56" height="56"></a>
+          <a href="#app-zelquen" aria-label="Zelquen" title="Zelquen"><img src="assets/icons/zelquen.png" alt="" width="56" height="56"></a>
+        </div>
+
+        <dl class="stats reveal">
+          <div><dt>Apps</dt><dd>8</dd></div>
+          <div><dt>Trackers</dt><dd>0</dd></div>
+          <div><dt>License</dt><dd>MIT · GPL-3.0</dd></div>
+          <div><dt>Built for</dt><dd>macOS 12+</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Apps ───────────────────────── -->
+    <section class="section" id="apps">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">The apps</p>
+          <h2>Eight apps. One philosophy.</h2>
+          <p class="section-sub">Every app in the forge is native, local-first and free to read. Pick one and put it to work.</p>
+        </div>
+
+        <div class="app-grid">
+          <article class="app-card reveal" id="app-top-frame">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/top-frame.png" alt="" width="64" height="64">
+              <div>
+                <h3>Top Frame</h3>
+                <p class="app-tag">The menu bar, under control.</p>
+              </div>
+            </div>
+            <p class="app-desc">Hide menu bar icons, watch CPU, GPU, RAM, disk, network and battery in the menu bar, ping your hosts — in about 20 MB of RAM.</p>
+            <ul class="chips"><li>Rust + Tauri</li><li>GPL-3.0</li><li>macOS 12+</li><li>Universal</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/top-frame/top-frame" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://top-frame.github.io/top-frame/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" id="app-banish">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/banish.png" alt="" width="64" height="64">
+              <div>
+                <h3>Banish</h3>
+                <p class="app-tag">Uninstall apps without the leftovers.</p>
+              </div>
+            </div>
+            <p class="app-desc">Shows you everything an app leaves behind, moves it to the Trash, and lets you put it back. Trust is the feature.</p>
+            <ul class="chips"><li>SwiftUI</li><li>MIT</li><li>macOS 14+</li><li>Pre-alpha</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/Sollama123/banish" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" id="app-autoframe">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/autoframe.svg" alt="" width="64" height="64">
+              <div>
+                <h3>AutoFrame</h3>
+                <p class="app-tag">Record once. It comes out looking edited.</p>
+              </div>
+            </div>
+            <p class="app-desc">Screen recorder with automatic auto-zoom — captures raw footage plus cursor telemetry, renders 16:9, 4:5, 9:16 or 1:1.</p>
+            <ul class="chips"><li>Swift + Python</li><li>MIT</li><li>macOS 13+</li><li>Alpha</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/Sollama123/autoframe" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://sollama123.github.io/autoframe/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" id="app-passdrill">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/passdrill.svg" alt="" width="64" height="64">
+              <div>
+                <h3>Passdrill</h3>
+                <p class="app-tag">Remember your passwords. Don't store them.</p>
+              </div>
+            </div>
+            <p class="app-desc">A native password trainer: generate or type a password, drill it from memory, then let it disappear. Offline and sandboxed.</p>
+            <ul class="chips"><li>Swift · AppKit</li><li>Offline</li><li>macOS 12+</li><li>v1.1.2</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/Sollama123/passdrill" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://sollama123.github.io/passdrill/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" id="app-clearmic">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/clearmic.png" alt="" width="64" height="64">
+              <div>
+                <h3>ClearMic</h3>
+                <p class="app-tag">Studio-clean mic on any call.</p>
+              </div>
+            </div>
+            <p class="app-desc">Removes keyboard clicks, fan and room noise in real time — with its own MIT virtual-mic driver. Fully local, no recordings.</p>
+            <ul class="chips"><li>C + Swift</li><li>Real-time DSP</li><li>Beta</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/Sollama123/ClearMic" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://sollama123.github.io/ClearMic/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" id="app-focuslock">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/focuslock.png" alt="" width="64" height="64">
+              <div>
+                <h3>FocusLock AI</h3>
+                <p class="app-tag">A quiet place to study, with a tutor on call.</p>
+              </div>
+            </div>
+            <p class="app-desc">Fullscreen study workspace, an on-device library, Canvas deadlines and a multi-turn AI tutor that works with your own key or Ollama.</p>
+            <ul class="chips"><li>Swift · SwiftUI</li><li>Local-first</li><li>BYO AI key</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/Sollama123/FocusLockAI" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://sollama123.github.io/FocusLockAI/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" id="app-keyflux">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/keyflux.png" alt="" width="64" height="64">
+              <div>
+                <h3>Keyflux</h3>
+                <p class="app-tag">Get past 100 WPM.</p>
+              </div>
+            </div>
+            <p class="app-desc">AI-coached typing trainer with keystroke heatmaps, bigram latency, a ghost pacer and targeted drills. One HTML file, no build step.</p>
+            <ul class="chips"><li>Single HTML file</li><li>MIT</li><li>Offline</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/Sollama123/Keyflux" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://sollama123.github.io/Keyflux/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+              <a href="https://sollama123.github.io/Keyflux/app.html" target="_blank" rel="noopener">Launch <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="app-card reveal" id="app-zelquen">
+            <div class="app-head">
+              <img class="app-icon" src="assets/icons/zelquen.png" alt="" width="64" height="64">
+              <div>
+                <h3>Zelquen</h3>
+                <p class="app-tag">Hold a key. Speak. Let go.</p>
+              </div>
+            </div>
+            <p class="app-desc">Private hold-to-talk dictation for macOS: hold a key, speak, let go, and the words are typed at your cursor — transcribed on your Mac.</p>
+            <ul class="chips"><li>macOS</li><li>On-device</li><li>Dictation</li></ul>
+            <div class="app-links">
+              <a href="https://github.com/Sollama123/zelquen" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://sollama123.github.io/zelquen/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Top Frame spotlight ───────────────────────── -->
+    <section class="section spotlight" id="topframe">
+      <div class="container">
+        <div class="spotlight-head reveal">
+          <p class="eyebrow">Featured app</p>
+          <h2>Top Frame</h2>
+          <p class="spotlight-sub">A lightweight menu bar monitor &amp; manager. Hide menu bar icons, watch every stat, and see your network — free, open source, and about 20 MB idle.</p>
+          <ul class="spot-list">
+            <li>Hide menu bar icons (macOS 27) — a free Bartender alternative</li>
+            <li>CPU, GPU, memory, disk, network, Wi-Fi, battery and temperatures in the menu bar</li>
+            <li>Ping hosts, measure DNS and packet loss, keep your Mac awake, cap battery charge</li>
+            <li>No web view ever runs at idle — a Rust menu bar process and a dashboard on demand</li>
+          </ul>
+          <div class="spot-meta">
+            <span class="pill">~19–22 MB idle</span>
+            <span class="pill">macOS 12+</span>
+            <span class="pill">Universal</span>
+            <span class="pill">GPL-3.0</span>
+            <span class="pill">14 ★</span>
+          </div>
+          <div class="install">
+            <div class="install-head">
+              <span class="install-title">Install with Homebrew</span>
+              <button class="copy-btn" type="button" data-copy="#tf-install"><span class="copy-label">Copy</span></button>
+            </div>
+            <pre><code id="tf-install">brew tap top-frame/top-frame https://github.com/top-frame/top-frame
+brew trust top-frame/top-frame
+brew install --cask top-frame/top-frame/top-frame</code></pre>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/top-frame/top-frame/releases/latest" target="_blank" rel="noopener">Download for Mac <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="https://top-frame.github.io/top-frame/" target="_blank" rel="noopener">Top Frame website <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="https://github.com/top-frame/top-frame" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="phone-grid">
+          <figure class="reveal">
+            <img src="assets/shots/topframe-overview.png" alt="Top Frame Overview in detailed mode: health check, quick actions and CPU stats" width="880" height="1600" loading="lazy">
+          </figure>
+          <figure class="reveal">
+            <img src="assets/shots/topframe-simple.png" alt="Top Frame simple view: CPU, memory, GPU, disk, battery, ping, download and upload at a glance" width="880" height="1600" loading="lazy">
+          </figure>
+          <figure class="reveal">
+            <img src="assets/shots/topframe-palette.png" alt="Top Frame command palette searching for keep awake" width="880" height="1600" loading="lazy">
+          </figure>
+          <figure class="reveal">
+            <video src="assets/shots/topframe-demo.mp4" poster="assets/shots/topframe-demo-poster.jpg" width="340" height="618" autoplay muted loop playsinline preload="metadata" aria-label="Top Frame demo: menu bar items, activity rings, command palette and simple view in motion"></video>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Closer look ───────────────────────── -->
+    <section class="section" id="closer">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">In pictures</p>
+          <h2>A closer look.</h2>
+          <p class="section-sub">Screens, cards and demos straight from the apps.</p>
+        </div>
+
+        <article class="showcase reveal">
+          <figure>
+            <img src="assets/shots/autoframe-poster.jpg" alt="AutoFrame recording rendered in 16:9 with an auto-zoomed camera" width="1200" height="675" loading="lazy">
+          </figure>
+          <div class="showcase-text">
+            <h3>AutoFrame</h3>
+            <p>Record your screen once. AutoFrame keeps the raw footage and cursor telemetry, then renders a camera that zooms into what you're doing — with a spring-smoothed camera, scaled cursor and click rings.</p>
+            <p>Editable by re-running: change a flag and re-render. Free, MIT, no account, no cloud.</p>
+            <div class="app-links">
+              <a href="https://sollama123.github.io/autoframe/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Sollama123/autoframe" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="showcase reveal reverse">
+          <figure>
+            <img src="assets/shots/focuslock-setup.png" alt="FocusLock AI setup screen with session length, study material and tutor options" width="1200" height="750" loading="lazy">
+          </figure>
+          <div class="showcase-text">
+            <h3>FocusLock AI</h3>
+            <p>Pick a length and press Start. A fullscreen workspace replaces your window, the Dock and the menu bar. Study with your library, take quick notes, and ask the tutor to Quiz Me, Explain, or check your work.</p>
+            <p>Your documents are indexed on this Mac in SQLite. Bring your own OpenAI, Anthropic, Gemini or Ollama setup — without a key you can still focus.</p>
+            <div class="app-links">
+              <a href="https://sollama123.github.io/FocusLockAI/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+              <a href="https://sollama123.github.io/FocusLockAI/demo.html" target="_blank" rel="noopener">Browser demo <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="showcase reveal">
+          <figure>
+            <img src="assets/shots/clearmic-dashboard.png" alt="ClearMic dashboard showing live microphone enhancement" width="1200" height="750" loading="lazy">
+          </figure>
+          <div class="showcase-text">
+            <h3>ClearMic</h3>
+            <p>A native microphone enhancer that removes keyboard typing, mouse clicks, fan and desk noise in real time while keeping your voice natural.</p>
+            <p>SwiftUI app, Swift core and a C real-time DSP chain — RNNoise, VAD gates, transient suppressor, leveler, limiter — feeding Zoom, Meet, Discord or Teams through ClearMic's own virtual microphone.</p>
+            <div class="app-links">
+              <a href="https://sollama123.github.io/ClearMic/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Sollama123/ClearMic" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="showcase reveal reverse">
+          <figure>
+            <img src="assets/shots/keyflux-hero.png" alt="Keyflux typing trainer mid-test with live WPM and accuracy" width="1200" height="750" loading="lazy">
+          </figure>
+          <div class="showcase-text">
+            <h3>Keyflux</h3>
+            <p>Most typing sites stop being useful at 60 WPM. Keyflux is built for the next 30: where you lose milliseconds, which bigrams are slow, and which finger transitions drag you down.</p>
+            <p>Race a ghost pacer, run targeted drills, follow an improvement roadmap — all in a single HTML file with zero dependencies.</p>
+            <div class="app-links">
+              <a href="https://sollama123.github.io/Keyflux/app.html" target="_blank" rel="noopener">Launch Keyflux <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Sollama123/Keyflux" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="showcase reveal">
+          <figure>
+            <img src="assets/shots/passdrill-card.png" alt="Passdrill password trainer" width="1200" height="630" loading="lazy">
+          </figure>
+          <div class="showcase-text">
+            <h3>Passdrill</h3>
+            <p>A password trainer, not a password manager. Generate a password or bring your own, type it while it's visible, then type it from memory.</p>
+            <p>When you've got it, Passdrill forgets it. Offline, sandboxed, no network.</p>
+            <div class="app-links">
+              <a href="https://sollama123.github.io/passdrill/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Sollama123/passdrill/releases/latest" target="_blank" rel="noopener">Download v1.1.2 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Principles ───────────────────────── -->
+    <section class="section principles" id="principles">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">What we believe</p>
+          <h2>Four rules, every app.</h2>
+          <p class="section-sub">The forge has a house style. It's why people trust a small Mac app.</p>
+        </div>
+        <div class="principle-grid">
+          <article class="principle reveal">
+            <span class="p-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+            </span>
+            <h3>Native</h3>
+            <p>Swift, SwiftUI, AppKit and Rust. Not a web page in a trench coat — no Electron, no framework, no 300 MB download.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="p-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            </span>
+            <h3>Local-first</h3>
+            <p>Your data stays on your Mac. No accounts, no tracking, no telemetry — not even a crash reporter that phones home.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="p-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6M13 4l-2 16"/></svg>
+            </span>
+            <h3>Free and open</h3>
+            <p>MIT or GPL-3.0. Read it, build it, fork it. The source is the documentation.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="p-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-5 7 5v8l-7 5-7-5V8z"/></svg>
+            </span>
+            <h3>Small on purpose</h3>
+            <p>One job per app, done properly. The menu bar app sits at ~20 MB idle. Every feature has to earn its place.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── More tools ───────────────────────── -->
+    <section class="section" id="more">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Also in the forge</p>
+          <h2>Smaller tools, same rules.</h2>
+        </div>
+        <ul class="more-list">
+          <li class="reveal">
+            <div>
+              <h3><a href="https://github.com/top-frame/topframe-detect" target="_blank" rel="noopener">topframe-detect <span aria-hidden="true">↗</span></a></h3>
+              <p>Private, on-device AI text and image detection for macOS. <span class="meta">v0.3.1</span></p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div>
+              <h3><a href="https://github.com/Sollama123/leakcheck" target="_blank" rel="noopener">leakcheck <span aria-hidden="true">↗</span></a></h3>
+              <p>Find leaked API keys in your files, staged changes and git history before you push.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div>
+              <h3><a href="https://github.com/Sollama123/devreport" target="_blank" rel="noopener">devreport <span aria-hidden="true">↗</span></a></h3>
+              <p>What did I do today? A local daily report over your sessions and GitHub activity.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div>
+              <h3><a href="https://github.com/Sollama123/ai-humanizer" target="_blank" rel="noopener">ai-humanizer <span aria-hidden="true">↗</span></a></h3>
+              <p>Local, auditable text humanizer with a clean web UI.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── Skills ───────────────────────── -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="skills-card reveal">
+          <div class="skills-copy">
+            <p class="eyebrow">Build with us</p>
+            <h2>Make your own Mac app.</h2>
+            <p>We wrote down the whole process as an agent skill: bundle a SwiftPM app, write the Info.plist, build the icon, sign it ad-hoc for development, sign with a Developer ID, notarize, staple, package a DMG, publish a release, and get the TCC permission strings right.</p>
+            <p>It's the same checklist every app here ships against — free, MIT, one install command.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://github.com/Sollama123/skills" target="_blank" rel="noopener">skills on GitHub <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="https://github.com/Sollama123/skills/blob/main/skills/apple-app/SKILL.md" target="_blank" rel="noopener">Read the apple-app skill <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="install skills-install">
+            <div class="install-head">
+              <span class="install-title">Install the skill</span>
+              <button class="copy-btn" type="button" data-copy="#skill-install"><span class="copy-label">Copy</span></button>
+            </div>
+            <pre><code id="skill-install">npx skills@latest add Sollama123/skills</code></pre>
+            <p class="install-note">Or in Claude Code: <code>/plugin marketplace add Sollama123/skills</code></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="" width="32" height="32">
+        <div>
+          <p class="footer-name">MacForge</p>
+          <p class="footer-tag">Open-source Mac apps. Native Swift and Rust. Local-first.</p>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://github.com/macforgehq" target="_blank" rel="noopener">GitHub org <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/Sollama123" target="_blank" rel="noopener">Sollama123 <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/Sollama123/skills" target="_blank" rel="noopener">Skills <span aria-hidden="true">↗</span></a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+    <div class="container footer-fine">
+      <p>© 2026 MacForge · MIT / GPL-3.0 · No cookies, no analytics, no tracking on this page either.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
