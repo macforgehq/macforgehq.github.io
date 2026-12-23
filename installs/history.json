@@ -12,5 +12,19 @@
     "macforgehq/leakcheck": 67,
     "macforgehq/devreport": 0,
     "macforgehq/ai-humanizer": 10
+  },
+  "2026-12-23": {
+    "top-frame/top-frame": 818,
+    "macforgehq/autoframe": 0,
+    "macforgehq/passdrill": 4,
+    "macforgehq/ClearMic": 0,
+    "macforgehq/FocusLockAI": 1,
+    "macforgehq/Keyflux": 0,
+    "macforgehq/zelquen": 0,
+    "macforgehq/banish": 1,
+    "top-frame/topframe-detect": 18,
+    "macforgehq/leakcheck": 67,
+    "macforgehq/devreport": 0,
+    "macforgehq/ai-humanizer": 10
   }
 }
