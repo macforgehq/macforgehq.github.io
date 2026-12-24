@@ -381,7 +381,8 @@ ul { padding: 0; list-style: none; }
 /* Closed app (Zelquen): crossed out, still readable */
 .app-card.is-closed { border-style: dashed; }
 .app-card.is-closed:hover { transform: none; background: var(--card); border-color: var(--border); box-shadow: none; }
-.closed-flag {
+.closed-flag,
+.soon-flag {
   align-self: flex-start;
   font-size: 0.66rem;
   font-weight: 700;
@@ -414,6 +415,14 @@ ul { padding: 0; list-style: none; }
 .app-card.is-closed .app-links a { color: var(--muted); }
 .app-card.is-closed .app-links a:hover { color: var(--text); }
 .dock a.is-closed { position: relative; }
+
+/* Coming soon apps: dashed card, muted icon, no hover lift, no links yet */
+.app-card.is-soon { border-style: dashed; background: transparent; }
+.app-card.is-soon:hover { transform: none; background: transparent; border-color: var(--border); box-shadow: none; }
+.app-card.is-soon .app-icon { filter: grayscale(1); opacity: 0.6; box-shadow: none; }
+.app-card.is-soon h3 { color: var(--muted); }
+.app-card.is-soon .chips li { background: transparent; color: var(--muted); }
+.soon-more { margin-top: 1.6rem; }
 .dock a.is-closed img { filter: grayscale(1); opacity: 0.5; }
 .dock a.is-closed::after {
   content: "";
