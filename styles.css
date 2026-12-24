@@ -320,6 +320,8 @@ ul { padding: 0; list-style: none; }
   font-size: 1.08rem;
   max-width: 38rem;
 }
+.section-sub a { color: var(--accent); font-weight: 600; }
+.section-sub a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ───────────── App grid ───────────── */
 .app-grid {
@@ -422,6 +424,8 @@ ul { padding: 0; list-style: none; }
 .app-card.is-soon .app-icon { filter: grayscale(1); opacity: 0.6; box-shadow: none; }
 .app-card.is-soon h3 { color: var(--muted); }
 .app-card.is-soon .chips li { background: transparent; color: var(--muted); }
+.app-card.is-soon .app-links a { color: var(--muted); }
+.app-card.is-soon .app-links a:hover { color: var(--accent); }
 .soon-more { margin-top: 1.6rem; }
 .dock a.is-closed img { filter: grayscale(1); opacity: 0.5; }
 .dock a.is-closed::after {
