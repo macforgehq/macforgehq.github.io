@@ -1,6 +1,6 @@
-# macforgehq.github.io
+# macshed.github.io
 
-Source of the MacForge website — **https://macforgehq.github.io**
+Source of the MacShed website — **https://macshed.github.io**
 
 Plain HTML, CSS and a little JavaScript. No framework, no build step, no analytics, no cookies.
 
@@ -14,4 +14,4 @@ python3 -m http.server 8000   # then open http://localhost:8000
 - `assets/` — app icons, screenshots, social card (`og.png`), logo
 - `404.html` — GitHub Pages 404
 
-The apps themselves live in [github.com/macforgehq](https://github.com/macforgehq).
+The apps themselves live in [github.com/macshed](https://github.com/macshed).

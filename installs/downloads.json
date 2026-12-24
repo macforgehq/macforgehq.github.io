@@ -11,7 +11,7 @@
       "latest_at": "2026-12-22T20:24:21Z"
     },
     {
-      "repo": "macforgehq/autoframe",
+      "repo": "macshed/autoframe",
       "name": "AutoFrame",
       "downloads": 0,
       "releases": 2,
@@ -19,7 +19,7 @@
       "latest_at": "2026-12-22T16:31:47Z"
     },
     {
-      "repo": "macforgehq/passdrill",
+      "repo": "macshed/passdrill",
       "name": "Passdrill",
       "downloads": 4,
       "releases": 2,
@@ -27,7 +27,7 @@
       "latest_at": "2026-12-22T15:17:31Z"
     },
     {
-      "repo": "macforgehq/ClearMic",
+      "repo": "macshed/ClearMic",
       "name": "ClearMic",
       "downloads": 0,
       "releases": 1,
@@ -35,7 +35,7 @@
       "latest_at": "2026-12-22T19:21:38Z"
     },
     {
-      "repo": "macforgehq/FocusLockAI",
+      "repo": "macshed/FocusLockAI",
       "name": "Focus Lock AI",
       "downloads": 1,
       "releases": 1,
@@ -43,7 +43,7 @@
       "latest_at": "2026-12-22T08:01:24Z"
     },
     {
-      "repo": "macforgehq/Keyflux",
+      "repo": "macshed/Keyflux",
       "name": "Keyflux",
       "downloads": 0,
       "releases": 0,
@@ -51,7 +51,7 @@
       "latest_at": null
     },
     {
-      "repo": "macforgehq/zelquen",
+      "repo": "macshed/zelquen",
       "name": "Zelquen",
       "downloads": 0,
       "releases": 1,
@@ -59,7 +59,7 @@
       "latest_at": "2026-12-22T08:02:54Z"
     },
     {
-      "repo": "macforgehq/banish",
+      "repo": "macshed/banish",
       "name": "Banish",
       "downloads": 1,
       "releases": 1,
@@ -75,7 +75,7 @@
       "latest_at": "2026-12-15T02:00:48Z"
     },
     {
-      "repo": "macforgehq/leakcheck",
+      "repo": "macshed/leakcheck",
       "name": "leakcheck",
       "downloads": 67,
       "releases": 5,
@@ -83,7 +83,7 @@
       "latest_at": "2026-12-22T21:05:12Z"
     },
     {
-      "repo": "macforgehq/devreport",
+      "repo": "macshed/devreport",
       "name": "devreport",
       "downloads": 0,
       "releases": 0,
@@ -91,7 +91,7 @@
       "latest_at": null
     },
     {
-      "repo": "macforgehq/ai-humanizer",
+      "repo": "macshed/ai-humanizer",
       "name": "ai-humanizer",
       "downloads": 10,
       "releases": 1,
