@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-23T07:14:53Z",
+  "updated": "2026-12-24T13:48:09Z",
   "note": "GitHub release-asset downloads (installable files only). A download is not a unique person.",
   "apps": [
     {
       "repo": "top-frame/top-frame",
       "name": "Top Frame",
-      "downloads": 818,
-      "releases": 78,
-      "latest": "v5.0.0-beta.13",
-      "latest_at": "2026-12-22T20:24:21Z"
+      "downloads": 894,
+      "releases": 84,
+      "latest": "v5.0.3",
+      "latest_at": "2026-12-24T13:43:29Z"
     },
     {
       "repo": "macshed/autoframe",
@@ -77,10 +77,10 @@
     {
       "repo": "macshed/leakcheck",
       "name": "leakcheck",
-      "downloads": 67,
-      "releases": 5,
-      "latest": "v0.2.3",
-      "latest_at": "2026-12-22T21:05:12Z"
+      "downloads": 109,
+      "releases": 7,
+      "latest": "v0.3.0",
+      "latest_at": "2026-12-24T05:30:21Z"
     },
     {
       "repo": "macshed/devreport",
@@ -99,5 +99,5 @@
       "latest_at": "2026-12-13T17:48:34Z"
     }
   ],
-  "total": 919
+  "total": 1037
 }
